@@ -1,7 +1,7 @@
 ### Guía para Markdowns
 
 Los numerales se usan para definir títulos.
-La manera en la que se usan los numerales se parecen a las etiquetas h1, h2, h3, etc, de html.
+La manera en la que se usan los numerales se parecen a las etiquetas h1, h2, h3, etc, de html.  
 Entre más numerales en una línea más pequeño será el título:
 
 # h1
@@ -28,5 +28,17 @@ Las listas ordenadas se pueden hacer con números, y para los sub-items se utili
    * subitem
    * subitem
 
+### Imágenes o Gifs
 
+Signo de admiración (!) + Corchetes [texto]. ej: ![Gokú] // Esto ayuda para los navegadores que no puedan reproducir la imagen.  
+Luego se pone el url de la imagen o gif entre paréntesis (url).
 
+![Gokú](https://i.pinimg.com/originals/d4/6e/29/d46e29b39029a53246904ac35a8694a7.gif)
+
+### Paragraphs
+
+Para separar las líneas y que el formato de texto no quede pegado, intenta agregar dos espacios al final de cada línea.
+
+Do I contradict myself?··  
+Very well then I contradict myself,··  
+(I am large, I contain multitudes.)  
